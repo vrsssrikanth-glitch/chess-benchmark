@@ -1,0 +1,29 @@
+{
+  "engine_path": "C:/stockfish/stockfish-windows-x86-64-avx2.exe",
+  "depth_primary": 18,
+  "depth_secondary": 12,
+  "threads": 1,
+  "hash_mb": 128,
+  "multipv": 1,
+  "pv_plies": 6,
+  "cp_thresholds": {
+    "inaccuracy": 30,
+    "mistake": 80,
+    "blunder": 200,
+    "good_max_loss": 10
+  },
+  "wp_thresholds": {
+    "inaccuracy": 5.0,
+    "mistake": 10.0,
+    "blunder": 15.0,
+    "good_max_loss": 2.0
+  },
+  "wp_multiplier": 0.00368208,
+  "cp_clip": 1000,
+  "mate_cp": 10000,
+  "sacrifice_material_cp": 200,
+  "explain_material_cp": 150,
+  "random_seed": 42,
+  "audit_sample_size": 100,
+  "qsearch_depth": 4
+}
