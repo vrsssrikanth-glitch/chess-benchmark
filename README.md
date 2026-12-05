@@ -43,3 +43,13 @@ parameters; nothing is hard-coded elsewhere. `test_framework.py` unit-tests the 
   (collapsed to OK / Inaccuracy / Mistake / Blunder).
 - Limitation: Lichess server labels are produced with a different engine depth/version; agreement measures
   convergence, not correctness.
+
+
+
+## Source data
+Games were sampled from the Lichess open database file
+`lichess_db_standard_rated_2026-11.pgn.zst` (games played in November 2026,
+CC0 licence, https://database.lichess.org).
+SHA-256: 6e38c29d29932374257debcf3cf8aab1c19d4aa4f5cccb798a370b9771530774
+The sampled games analysed in the paper are in `games/`. The sampler read only
+the beginning of the file, so the sample covers the earliest games of the month.
